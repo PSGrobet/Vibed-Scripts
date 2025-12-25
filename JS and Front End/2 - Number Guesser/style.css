@@ -1,0 +1,48 @@
+:root {
+  font-size: 22px;
+}
+body {
+  font-family: sans-serif;
+  background: #0b0b0b;
+  color: #ddd;
+  max-width: 400px;
+  margin: 2rem auto;
+  text-align: center;
+}
+input {
+  padding: 0.5rem 0 0.5rem 0.5rem;
+  width: 120px;
+  font-size: 1rem;
+  text-align: center;
+  background: #0b0b0b;
+  color: #ddd;
+  border: none;
+  border-bottom: 2px solid #c37c0b;
+}
+button {
+  padding: 0.5rem 1rem;
+  margin-left: 0.5rem;
+  background: #c37c0b;
+  color: #eee;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+#attemptsLeft {
+	color: green;
+}
+#message {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.victory {
+  color: green;
+}
+
+.loss {
+  color: red;
+}
+#guess-list {
+	display: none;
+	text-align: left;
+}
